@@ -1,6 +1,8 @@
 # VNC Browser
 
-A modern web-based VNC client built with React and TypeScript that connects to VNC servers via WebSocket protocol. Designed for deployment on Cloudflare Pages.
+Browser-native VNC client supporting WebSocket connections, authentication, and automated setup via URL parameters. Deployable on Cloudflare.
+
+https://vnc-browser.chuo.me
 
 ## Features
 
@@ -157,6 +159,11 @@ The project includes optimized build configuration for Cloudflare Pages:
 - `_redirects`: SPA routing support
 - Optimized asset chunking
 - TypeScript compilation
+
+## Thanks
+
+- https://github.com/novnc/noVNC
+- https://github.com/novnc/websockify
 
 ## License
 
